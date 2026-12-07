@@ -1,135 +1,182 @@
-# Hi there 👋 I'm Soumya Mishra
 
-🎓 BCA Graduate | 💻 Aspiring Software Engineer | 🚀 Backend & Full Stack Developer
+<h1 align="center">Hi there 👋 I'm Soumya Mishra</h1>
 
-I'm a final-year Bachelor of Computer Applications student at IMED, Bharati Vidyapeeth University, Pune, with a CGPA of 9.5/10. I enjoy building scalable web applications, designing databases, solving coding problems, and learning new technologies.
+<h3 align="center">
+  🎓 MCA Student @ MIT-WPU | 💻 Aspiring Software Engineer | 🚀 Backend & Full Stack Developer
+</h3>
 
-## 🌟 About Me
-
-- 🎓 BCA Student (2023–2026)
-- 🏆 Merit Scholarship Recipient
-- 👩‍💼 Class Representative (2023–2026)
-- 💻 Passionate about Software Development & Backend Engineering
-- 📚 Currently learning Spring Boot, React.js, JWT/OAuth2, and Advanced DSA
-- 🎯 Seeking Software Engineering Internships and Entry-Level Roles
+<p align="center">
+  BCA graduate with a CGPA of 9.5/10, currently pursuing MCA at MIT World Peace University, Pune.
+  Passionate about software development, backend engineering, database design, and building practical applications.
+</p>
 
 ---
 
-## 🛠 Tech Stack
+<h2>🌟 About Me</h2>
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-### Backend & Web
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-02569B?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<ul>
+  <li>🎓 MCA Student at MIT World Peace University (2026–Present)</li>
+  <li>🎓 BCA Graduate from IMED, Bharati Vidyapeeth University (2023–2026)</li>
+  <li>🏆 Dr. Patangrao Kadam Merit Scholarship Recipient</li>
+  <li>💻 Passionate about Software Development & Backend Engineering</li>
+  <li>📚 Currently learning Spring Boot, React.js, and DSA</li>
+  <li>🎯 Interested in Software Engineering and Backend Development opportunities</li>
+</ul>
 
 ---
 
-## 🚀 Featured Projects
+<h2>🛠 Tech Stack</h2>
 
-### 📦 AWSM - Asset Workstation Smart Monitoring System
-A centralized asset tracking platform managing 3500+ institutional assets.
+<h3>Languages</h3>
 
-**Tech Stack:** Node.js, Express.js, PostgreSQL, REST APIs, QR Code Integration
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+</p>
 
-✨ Features:
-- Asset lifecycle management
-- Role-Based Access Control (RBAC)
-- QR-based asset identification
-- Automated reporting
-- Normalized PostgreSQL database
+<h3>Backend & Web Development</h3>
 
----
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
 
-### 🏠 StayMate - Accommodation Management System
+<h3>Databases</h3>
 
-A multi-role property management platform for landlords and tenants.
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
-**Tech Stack:** PHP, MySQL, HTML, CSS
+<h3>Tools & Platforms</h3>
 
-✨ Features:
-- Property listings
-- Booking management
-- Tenant profiles
-- CRUD operations
-- Responsive design
-
----
-
-### 💰 Expense Tracker
-
-Personal finance tracking application with expense categorization and monthly summaries.
-
-**Tech Stack:** Python, HTML, CSS
-
-✨ Features:
-- Expense categorization
-- Monthly reports
-- Persistent data storage
-- Financial insights
-
----
-
-## 📚 Currently Learning
-
-```text
-🌱 Spring Boot
-🌱 React.js
-🌱 JWT Authentication
-🌱 OAuth2
-🌱 Data Structures & Algorithms
-🌱 System Design Fundamentals
-```
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+</p>
 
 ---
 
-## 🏆 Achievements
+<h2>🚀 Featured Projects</h2>
 
-🥇 1st Place - QueryXplode (C-Googly 2025)
+<h3>📦 AWSM - Asset Workstation Smart Monitoring System</h3>
 
-🥈 Runner-Up - Code Carnival 2026
+<p>
+  A centralized institutional asset management platform designed to track
+  <b>3,500+ assets</b>.
+</p>
 
-🎖 Dr. Patangrao Kadam Merit Scholarship (2025-26)
+<p><b>Tech Stack:</b> Node.js, Express.js, PostgreSQL, REST APIs, QR Code Integration, RBAC</p>
 
-👑 Miss BCA Award
+<b>✨ Features:</b>
+<ul>
+  <li>Asset lifecycle management</li>
+  <li>15+ RESTful API endpoints</li>
+  <li>Role-Based Access Control (Admin/Staff)</li>
+  <li>QR-based asset identification</li>
+  <li>Automated report generation</li>
+  <li>Normalized PostgreSQL database with indexing</li>
+</ul>
 
-👩‍💼 Elected Class Representative for 3 Consecutive Years
+<h3>🏠 StayMate - Accommodation Management System</h3>
+
+<p>
+  A multi-role property management platform for landlords and tenants.
+</p>
+
+<p><b>Tech Stack:</b> PHP, MySQL, HTML5, CSS3</p>
+
+<b>✨ Features:</b>
+<ul>
+  <li>Property listings and management</li>
+  <li>Booking management</li>
+  <li>Tenant profiles</li>
+  <li>CRUD operations</li>
+  <li>Server-side validation</li>
+  <li>Responsive front-end</li>
+</ul>
+
+<h3>💰 Expense Tracker</h3>
+
+<p>
+  A personal finance application for tracking and categorizing daily expenses.
+</p>
+
+<p><b>Tech Stack:</b> Python, HTML, CSS</p>
+
+<b>✨ Features:</b>
+<ul>
+  <li>Expense categorization</li>
+  <li>Monthly expense summaries</li>
+  <li>Spending trend analysis</li>
+  <li>File-based data persistence</li>
+</ul>
 
 ---
 
+<h2>📚 Currently Learning</h2>
 
-## 🤝 Let's Connect
-
-📧 Email: soumyamishra8793@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/soumi27/
-
-🌐 Portfolio: https://soumi27.github.io/
-
-🐙 GitHub: https://github.com/Soumi27
+<ul>
+  <li>🌱 Spring Boot</li>
+  <li>🌱 React.js</li>
+  <li>🌱 JWT / OAuth2</li>
+  <li>🌱 Data Structures & Algorithms</li>
+</ul>
 
 ---
 
-### ✨ Fun Fact
+<h2>🏆 Achievements</h2>
 
-I love turning ideas into software, solving challenging problems, and continuously learning new technologies. Every project is a new adventure in building something meaningful. 🚀
+<ul>
+  <li>🥇 <b>1st Place</b> - QueryXplode, C-Googly 2025</li>
+  <li>🥈 <b>Runner-Up</b> - Code Carnival 2026</li>
+  <li>🎖 Dr. Patangrao Kadam Merit Scholarship (2025–26)</li>
+  <li>👑 Miss BCA Award</li>
+  <li>👩‍💼 Class Representative (2023–2026)</li>
+</ul>
+
+---
+
+<h2>📜 Certifications</h2>
+
+<ul>
+  <li>Core Java with AI - Internshala (2024)</li>
+  <li>Full Stack Web Development - Internshala (2024)</li>
+  <li>Programming in Python with AI - Internshala (2025)</li>
+  <li>SQL for Data Analysts with AI - Internshala (2026)</li>
+  <li>CodeChef - Python and Java</li>
+</ul>
+
+---
+
+<h2>🤝 Let's Connect</h2>
+
+<p>
+  📧 <b>Email:</b>
+  <a href="mailto:soumyamishra8793@gmail.com">soumyamishra8793@gmail.com</a>
+  <br/>
+  💼 <b>LinkedIn:</b>
+  <a href="https://www.linkedin.com/in/soumi27/">soumi27</a>
+  <br/>
+  🌐 <b>Portfolio:</b>
+  <a href="https://soumi27.github.io/">soumi27.github.io</a>
+  <br/>
+  🐙 <b>GitHub:</b>
+  <a href="https://github.com/Soumi27">Soumi27</a>
+</p>
+
+---
+
+<h3 align="center">✨ Always curious, always learning, always building! 🚀</h3>
